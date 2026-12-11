@@ -1,6 +1,6 @@
 # Skills Hub — Gemini CLI extension
 
-Search and install **6,500+ AI agent skills** from
+Search and install **16,000+ AI agent skills** from
 [skills-hub.ai](https://skills-hub.ai) without leaving Gemini CLI.
 
 Skills are reusable `SKILL.md` instruction sets (the open Agent Skills standard)

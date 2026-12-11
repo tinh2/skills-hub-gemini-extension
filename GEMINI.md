@@ -1,7 +1,7 @@
 # Skills Hub
 
 This extension connects Gemini CLI to [skills-hub.ai](https://skills-hub.ai) — an
-open catalog of 15,000+ AI agent skills (reusable `SKILL.md` instruction sets)
+open catalog of 16,000+ AI agent skills (reusable `SKILL.md` instruction sets)
 synced from 300+ source repos.
 
 When the user wants to find or add a capability ("is there a skill for X?",
